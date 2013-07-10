@@ -1,0 +1,25 @@
+# Queue
+
+ * ~~[Grunt @jmhobbs](https://twitter.com/jmhobbs/status/309329317958135808)~~
+ * ~~[Yo + Bower @amwirick](https://twitter.com/amWirick/status/309325341133008896)~~
+ * [JS Testing @mattdsteele](https://twitter.com/mattdsteele/status/309338213993046016)
+ * D3.js Mike Macaulay (via meetup e-mail)
+ * ~~[AngularJS @jerodsanto](https://twitter.com/jerodsanto/status/309340902562877441)~~
+ * [Advanced Ember.js @toranb](https://twitter.com/toranb/status/314026876492447745)
+ * Building projector dashboards with Node, Socket.IO, and Raspberry PI (Rob Hruska)
+ * [Karma Test Runner, Bruce Coddington](https://twitter.com/BruceCoddington/status/351326969356492800)
+
+## Yet to be Topic'd Volunteers
+
+ * Douglas Martin (in person)
+
+
+## Unassigned Topics
+
+ * JavaScript Quizzes / WAT.js (see: https://pinboard.in/u:zachleat/t:javascript-quiz/)
+
+## Lightning Talks
+
+ * ~~[@alexpgates on Voice controlled lights](https://twitter.com/alexpgates/status/329003398210920448)~~
+ * ~~[@lessis](https://twitter.com/zachleat/status/329006384559558657)~~
+ * [@codypeterson](https://twitter.com/codypeterson/status/353239140504043521) on Web Animation
