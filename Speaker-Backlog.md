@@ -24,3 +24,4 @@
  * ~~[@lessis](https://twitter.com/zachleat/status/329006384559558657)~~
  * [@codypeterson](https://twitter.com/codypeterson/status/353239140504043521) on Web Animation
  * [@mattdsteele](https://twitter.com/mattdsteele/status/355149425926086656) on Device APIs
+ * @zachleat on position: sticky
