@@ -22,6 +22,7 @@
 
  * ~~[@alexpgates on Voice controlled lights](https://twitter.com/alexpgates/status/329003398210920448)~~
  * ~~[@lessis](https://twitter.com/zachleat/status/329006384559558657)~~
- * [@codypeterson](https://twitter.com/codypeterson/status/353239140504043521) on Web Animation
- * [@mattdsteele](https://twitter.com/mattdsteele/status/355149425926086656) on Device APIs
+ * ~~[@codypeterson](https://twitter.com/codypeterson/status/353239140504043521) on Web Animation~~
+ * ~~[@mattdsteele](https://twitter.com/mattdsteele/status/355149425926086656) on Device APIs~~
  * @zachleat on position: sticky
+ * [@loktar00](https://twitter.com/rem/status/369217674791755777) on JSBin comp contribution
