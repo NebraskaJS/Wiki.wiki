@@ -6,7 +6,7 @@
  * D3.js Mike Macaulay (via meetup e-mail)
  * ~~[AngularJS @jerodsanto](https://twitter.com/jerodsanto/status/309340902562877441)~~
  * [Advanced Ember.js @toranb](https://twitter.com/toranb/status/314026876492447745)
- * Building projector dashboards with Node, Socket.IO, and Raspberry PI (Rob Hruska)
+ * ~~Building projector dashboards with Node, Socket.IO, and Raspberry PI (Rob Hruska)~~
  * [Karma Test Runner, Bruce Coddington](https://twitter.com/BruceCoddington/status/351326969356492800)
 
 ## Yet to be Topic'd Volunteers
