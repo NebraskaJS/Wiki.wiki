@@ -26,3 +26,4 @@
  * ~~[@mattdsteele](https://twitter.com/mattdsteele/status/355149425926086656) on Device APIs~~
  * @zachleat on position: sticky
  * [@loktar00](https://twitter.com/rem/status/369217674791755777) on JSBin comp contribution. [Blog](http://www.somethinghitme.com/2013/08/18/recreating-gifs-for-the-jsbin-compo/)
+* John Hobbs on Hubot (by e-mail)
