@@ -27,3 +27,5 @@
  * @zachleat on position: sticky
  * [@loktar00](https://twitter.com/rem/status/369217674791755777) on JSBin comp contribution. [Blog](http://www.somethinghitme.com/2013/08/18/recreating-gifs-for-the-jsbin-compo/)
  * John Hobbs on Hubot (by e-mail)
+ * [Adam Barney](https://twitter.com/cabarney/status/381052924744314880)
+ * [Jim Hood](https://twitter.com/hoodja/status/381260501247725568)
