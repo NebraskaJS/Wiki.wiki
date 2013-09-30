@@ -8,6 +8,7 @@
  * [Advanced Ember.js @toranb](https://twitter.com/toranb/status/314026876492447745)
  * ~~Building projector dashboards with Node, Socket.IO, and Raspberry PI (Rob Hruska)~~
  * [Karma Test Runner, Bruce Coddington](https://twitter.com/BruceCoddington/status/351326969356492800)
+ * [Hardware is the New Geocities by @mattdsteele](https://twitter.com/nebraskajs/status/384703502074650625)
 
 ## Yet to be Topic'd Volunteers
 
