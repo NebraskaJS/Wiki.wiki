@@ -30,3 +30,5 @@
  * John Hobbs on Hubot (by e-mail)
  * [Adam Barney](https://twitter.com/cabarney/status/381052924744314880)
  * [Jim Hood](https://twitter.com/hoodja/status/381260501247725568)
+ * [@MattPayneOrg](https://twitter.com/MattPayneOrg/status/385184793257717760) on [JSPlumb](https://github.com/sporritt/jsplumb/)
+ * [@paulgraff] via Twitter DM
