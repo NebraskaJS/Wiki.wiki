@@ -32,3 +32,5 @@
  * [Jim Hood](https://twitter.com/hoodja/status/381260501247725568)
  * [@MattPayneOrg](https://twitter.com/MattPayneOrg/status/385184793257717760) on [JSPlumb](https://github.com/sporritt/jsplumb/)
  * [@paulgraff](https://twitter.com/paulgraff) via Twitter DM
+ * Alex Gates on [Annyang](https://www.talater.com/annyang/) (via email)
+ * Alec Larson: New in ES6 (via email)
