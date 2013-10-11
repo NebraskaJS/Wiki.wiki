@@ -30,7 +30,7 @@
  * John Hobbs on Hubot (by e-mail)
  * [Adam Barney](https://twitter.com/cabarney/status/381052924744314880)
  * [Jim Hood](https://twitter.com/hoodja/status/381260501247725568)
- * [@MattPayneOrg](https://twitter.com/MattPayneOrg/status/385184793257717760) on [JSPlumb](https://github.com/sporritt/jsplumb/)
+ * ~~[@MattPayneOrg](https://twitter.com/MattPayneOrg/status/385184793257717760) on [JSPlumb](https://github.com/sporritt/jsplumb/)~~ Still want to give a lightning talk on JSPlumb, but 11/5/13 no longer works for me.   Assume this is ok since you have tons of great lightning talks lined up here.
  * [@paulgraff](https://twitter.com/paulgraff) via Twitter DM
  * Alex Gates on [Annyang](https://www.talater.com/annyang/) (via email)
  * Alec Larsen: New in ES6 (via email)
