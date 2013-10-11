@@ -34,3 +34,4 @@
  * [@paulgraff](https://twitter.com/paulgraff) via Twitter DM
  * Alex Gates on [Annyang](https://www.talater.com/annyang/) (via email)
  * Alec Larsen: New in ES6 (via email)
+ * [Eli Perelman](http://eliperelman.com) JavaScript Code Golf
