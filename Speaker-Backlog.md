@@ -35,3 +35,5 @@
  * Alex Gates on [Annyang](https://www.talater.com/annyang/) (via email)
  * Alec Larsen: New in ES6 (via email)
  * [Eli Perelman](http://eliperelman.com) JavaScript Code Golf
+ * [Bryan Rockwood](https://twitter.com/nicknisi/status/388689989837393921) on emscripten
+ * [Nick Nisi](https://twitter.com/nicknisi/status/388465537493106688)
