@@ -28,10 +28,6 @@
 
 ## Lightning Talks
 
- * ~~[@alexpgates on Voice controlled lights](https://twitter.com/alexpgates/status/329003398210920448)~~
- * ~~[@lessis](https://twitter.com/zachleat/status/329006384559558657)~~
- * ~~[@codypeterson](https://twitter.com/codypeterson/status/353239140504043521) on Web Animation~~
- * ~~[@mattdsteele](https://twitter.com/mattdsteele/status/355149425926086656) on Device APIs~~
  * @zachleat on position: sticky
  * John Hobbs on Hubot (by e-mail)
  * [Jim Hood](https://twitter.com/hoodja/status/381260501247725568)
