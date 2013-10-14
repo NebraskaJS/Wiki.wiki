@@ -19,6 +19,13 @@
 
  * JavaScript Quizzes / WAT.js (see: https://pinboard.in/u:zachleat/t:javascript-quiz/)
 
+## Lightning Talks (Lightning Round)
+ * [@loktar00](https://twitter.com/rem/status/369217674791755777) on JSBin comp contribution. [Blog](http://www.somethinghitme.com/2013/08/18/recreating-gifs-for-the-jsbin-compo/)
+ * [@paulgraff](https://twitter.com/paulgraff) on AngularJS Directives
+ * Alec Larsen: New in ES6 (via email)
+ * [Bryan Rockwood](https://twitter.com/nicknisi/status/388689989837393921) on emscripten
+ * [Adam Barney](https://twitter.com/cabarney/status/381052924744314880)
+
 ## Lightning Talks
 
  * ~~[@alexpgates on Voice controlled lights](https://twitter.com/alexpgates/status/329003398210920448)~~
@@ -26,14 +33,9 @@
  * ~~[@codypeterson](https://twitter.com/codypeterson/status/353239140504043521) on Web Animation~~
  * ~~[@mattdsteele](https://twitter.com/mattdsteele/status/355149425926086656) on Device APIs~~
  * @zachleat on position: sticky
- * [@loktar00](https://twitter.com/rem/status/369217674791755777) on JSBin comp contribution. [Blog](http://www.somethinghitme.com/2013/08/18/recreating-gifs-for-the-jsbin-compo/)
  * John Hobbs on Hubot (by e-mail)
- * [Adam Barney](https://twitter.com/cabarney/status/381052924744314880)
  * [Jim Hood](https://twitter.com/hoodja/status/381260501247725568)
- * ~~[@MattPayneOrg](https://twitter.com/MattPayneOrg/status/385184793257717760) on [JSPlumb](https://github.com/sporritt/jsplumb/)~~ Still want to give a lightning talk on JSPlumb, but 11/5/13 no longer works for me.   Assume this is ok since you have tons of great lightning talks lined up here.
- * [@paulgraff](https://twitter.com/paulgraff) on AngularJS Directives
+ * [@MattPayneOrg](https://twitter.com/MattPayneOrg/status/385184793257717760) on [JSPlumb](https://github.com/sporritt/jsplumb/)
  * Alex Gates on [Annyang](https://www.talater.com/annyang/) (via email)
- * Alec Larsen: New in ES6 (via email)
  * [Eli Perelman](http://eliperelman.com) JavaScript Code Golf
- * [Bryan Rockwood](https://twitter.com/nicknisi/status/388689989837393921) on emscripten
  * [Nick Nisi](https://twitter.com/nicknisi/status/388465537493106688)
