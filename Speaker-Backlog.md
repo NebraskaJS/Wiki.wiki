@@ -33,5 +33,5 @@
  * [@MattPayneOrg](https://twitter.com/MattPayneOrg/status/385184793257717760) on [JSPlumb](https://github.com/sporritt/jsplumb/)
  * Alex Gates on [Annyang](https://www.talater.com/annyang/) (via email)
  * [Eli Perelman](http://eliperelman.com) JavaScript Code Golf
- * [Nick Nisi](https://twitter.com/nicknisi/status/388465537493106688)
+ * Nick Nisi - TypeScript
  * Adam Barney (@cabarney): [Why the Front End Matters - Even for Microsoft Developers](https://twitter.com/cabarney/status/381052924744314880)
