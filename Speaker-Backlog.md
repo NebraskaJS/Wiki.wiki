@@ -19,19 +19,12 @@
 
  * JavaScript Quizzes / WAT.js (see: https://pinboard.in/u:zachleat/t:javascript-quiz/)
 
-## Lightning Talks (Lightning Round)
- * [@loktar00](https://twitter.com/rem/status/369217674791755777) on JSBin comp contribution. [Blog](http://www.somethinghitme.com/2013/08/18/recreating-gifs-for-the-jsbin-compo/)
- * [@paulgraff](https://twitter.com/paulgraff) on AngularJS Directives
- * Alec Larsen: New in ES6 (via email)
- * [Bryan Rockwood](https://twitter.com/nicknisi/status/388689989837393921) on emscripten
- * [Jim Hood](https://twitter.com/hoodja/status/381260501247725568)
-
 ## Lightning Talks
 
- * @zachleat on position: sticky
  * John Hobbs on Hubot (by e-mail)
  * [@MattPayneOrg](https://twitter.com/MattPayneOrg/status/385184793257717760) on [JSPlumb](https://github.com/sporritt/jsplumb/)
  * Alex Gates on [Annyang](https://www.talater.com/annyang/) (via email)
  * [Eli Perelman](http://eliperelman.com) JavaScript Code Golf
  * Nick Nisi - TypeScript
  * Adam Barney (@cabarney): [Why the Front End Matters - Even for Microsoft Developers](https://twitter.com/cabarney/status/381052924744314880)
+ * zachleat on RWD tables or Font Icons
