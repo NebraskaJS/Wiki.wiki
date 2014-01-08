@@ -28,3 +28,4 @@
  * Nick Nisi - TypeScript
  * Adam Barney (@cabarney): [Why the Front End Matters - Even for Microsoft Developers](https://twitter.com/cabarney/status/381052924744314880)
  * zachleat on RWD tables or Font Icons
+ * David Kerber on CoffeeScript
