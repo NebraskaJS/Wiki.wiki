@@ -1,14 +1,10 @@
 # Queue
 
- * ~~[Grunt @jmhobbs](https://twitter.com/jmhobbs/status/309329317958135808)~~
- * ~~[Yo + Bower @amwirick](https://twitter.com/amWirick/status/309325341133008896)~~
  * [JS Testing @mattdsteele](https://twitter.com/mattdsteele/status/309338213993046016)
+ * [DevTools by @jerodsanto](https://twitter.com/jerodsanto/status/426761487089016832)
  * D3.js Mike Macaulay (via meetup e-mail)
- * ~~[AngularJS @jerodsanto](https://twitter.com/jerodsanto/status/309340902562877441)~~
  * [Advanced Ember.js @toranb](https://twitter.com/toranb/status/314026876492447745)
- * ~~Building projector dashboards with Node, Socket.IO, and Raspberry PI (Rob Hruska)~~
  * [Karma Test Runner, Bruce Coddington](https://twitter.com/BruceCoddington/status/351326969356492800)
- * [Hardware is the New Geocities by @mattdsteele](https://twitter.com/nebraskajs/status/384703502074650625)
 
 ## Yet to be Topic'd Volunteers
 
