@@ -21,6 +21,7 @@
  * [@MattPayneOrg](https://twitter.com/MattPayneOrg/status/385184793257717760) on [JSPlumb](https://github.com/sporritt/jsplumb/)
  * Alex Gates on [Annyang](https://www.talater.com/annyang/) (via email)
  * [Eli Perelman](http://eliperelman.com) JavaScript Code Golf
+ * [Eli Perelman on fn.js](https://twitter.com/nebraskajs/status/427921001918128128)
  * Nick Nisi - TypeScript
  * Adam Barney (@cabarney): [Why the Front End Matters - Even for Microsoft Developers](https://twitter.com/cabarney/status/381052924744314880)
  * zachleat on RWD tables or Font Icons
