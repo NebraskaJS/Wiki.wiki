@@ -27,3 +27,7 @@
  * zachleat on RWD tables or Font Icons
  * David Kerber on CoffeeScript
  * JP Richardson on JavaScript + Bitcoin https://twitter.com/jprichardson/status/423164503048474624
+
+## Topics
+
+ * http://sweetjs.org/
