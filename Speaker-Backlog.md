@@ -13,6 +13,7 @@
 
 ## Unassigned Topics
 
+ * http://sweetjs.org/
  * JavaScript Quizzes / WAT.js (see: https://pinboard.in/u:zachleat/t:javascript-quiz/)
 
 ## Lightning Talks
@@ -27,7 +28,3 @@
  * zachleat on RWD tables or Font Icons
  * David Kerber on CoffeeScript
  * JP Richardson on JavaScript + Bitcoin https://twitter.com/jprichardson/status/423164503048474624
-
-## Topics
-
- * http://sweetjs.org/
