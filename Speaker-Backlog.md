@@ -15,6 +15,7 @@
 
  * http://sweetjs.org/
  * JavaScript Quizzes / WAT.js (see: https://pinboard.in/u:zachleat/t:javascript-quiz/)
+ * https://twitter.com/NebraskaUX/status/459741625267138560
 
 ## Lightning Talks
 
