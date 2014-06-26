@@ -1,7 +1,6 @@
 # Queue
 
  * [JS Testing @mattdsteele](https://twitter.com/mattdsteele/status/309338213993046016)
- * [DevTools by @jerodsanto](https://twitter.com/jerodsanto/status/426761487089016832)
  * D3.js Mike Macaulay (via meetup e-mail)
  * [Advanced Ember.js @toranb](https://twitter.com/toranb/status/314026876492447745)
  * [Karma Test Runner, Bruce Coddington](https://twitter.com/BruceCoddington/status/351326969356492800)
@@ -26,6 +25,7 @@
  * [Eli Perelman on fn.js](https://twitter.com/nebraskajs/status/427921001918128128)
  * Nick Nisi - TypeScript
  * Adam Barney (@cabarney): [Why the Front End Matters - Even for Microsoft Developers](https://twitter.com/cabarney/status/381052924744314880)
- * zachleat on RWD tables or Font Icons
+ * zachleat on RWD tables
  * David Kerber on CoffeeScript
  * JP Richardson on JavaScript + Bitcoin https://twitter.com/jprichardson/status/423164503048474624
+ * William Riley (MTK) @Bill_Riley on HTTP/2 (~SPDY) via Twitter DM
