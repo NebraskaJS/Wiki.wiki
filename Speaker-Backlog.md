@@ -1,6 +1,7 @@
 # Lightning Round II Talk List
 
- * William Riley (MTK) @Bill_Riley on HTTP/2 (~SPDY) via Twitter DM
+ * HTTP/2 (~SPDY) by William Riley (MTK) @Bill_Riley via Twitter DM
+ * [The Marvel API by Javazquez](https://twitter.com/javazquez/status/484117435050508288)
 
 
 
