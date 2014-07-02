@@ -1,4 +1,10 @@
-# Queue
+# Lightning Round II Talk List
+
+ * William Riley (MTK) @Bill_Riley on HTTP/2 (~SPDY) via Twitter DM
+
+
+
+# Longer Length Talk Queue
 
  * [JS Testing @mattdsteele](https://twitter.com/mattdsteele/status/309338213993046016)
  * D3.js Mike Macaulay (via meetup e-mail)
@@ -28,4 +34,3 @@
  * zachleat on RWD tables
  * David Kerber on CoffeeScript
  * JP Richardson on JavaScript + Bitcoin https://twitter.com/jprichardson/status/423164503048474624
- * William Riley (MTK) @Bill_Riley on HTTP/2 (~SPDY) via Twitter DM
