@@ -1,12 +1,6 @@
-# Lightning Round II Talk List
-
- * HTTP/2 (~SPDY) by William Riley (MTK) @Bill_Riley via Twitter DM
- * [The Marvel API by Javazquez](https://twitter.com/javazquez/status/484117435050508288)
-
-
-
 # Longer Length Talk Queue
 
+ * Matt Hova’s generate a 3D Printing model in a browser app
  * [JS Testing @mattdsteele](https://twitter.com/mattdsteele/status/309338213993046016)
  * D3.js Mike Macaulay (via meetup e-mail)
  * [Advanced Ember.js @toranb](https://twitter.com/toranb/status/314026876492447745)
