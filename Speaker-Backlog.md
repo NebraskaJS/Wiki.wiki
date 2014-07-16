@@ -1,6 +1,7 @@
 # Longer Length Talk Queue
 
  * Matt Hova’s generate a 3D Printing model in a browser app
+ * Wes McClure: Versioning reproducible nodejs dev environments with vagrant (via email)
  * [JS Testing @mattdsteele](https://twitter.com/mattdsteele/status/309338213993046016)
  * D3.js Mike Macaulay (via meetup e-mail)
  * [Advanced Ember.js @toranb](https://twitter.com/toranb/status/314026876492447745)
