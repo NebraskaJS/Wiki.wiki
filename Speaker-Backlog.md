@@ -30,4 +30,4 @@
  * zachleat on RWD tables
  * David Kerber on CoffeeScript
  * JP Richardson on JavaScript + Bitcoin https://twitter.com/jprichardson/status/423164503048474624
- * John Hobbs on Pack Faces: WebRTC, Socket.io, GIFs (via email)
+ * John Hobbs on Pack Faces: Web Camera (getUserMedia), Socket.io, GIF creation (via email)
