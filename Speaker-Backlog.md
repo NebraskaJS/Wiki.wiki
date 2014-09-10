@@ -31,4 +31,5 @@
  * David Kerber on CoffeeScript
  * JP Richardson on JavaScript + Bitcoin https://twitter.com/jprichardson/status/423164503048474624
  * John Hobbs on Pack Faces: Web Camera (getUserMedia), Socket.io, GIF creation (via email)
- * @snekse on Protractor testing
+ * [Derek Eskens](https://plus.google.com/+DerekEskens/about) on Protractor testing
+ * [Derek Eskens](https://plus.google.com/+DerekEskens/about) on Selenium Grid
